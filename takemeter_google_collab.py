@@ -351,7 +351,7 @@ print("✅ Groq client initialized")
 # skeleton will NOT classify correctly — you must fill it in.
 
 SYSTEM_PROMPT = """
-You are classifying posts from r/anime, a large anime discussion community.
+You are classifying posts from MyAnimeList, a large anime discussion community.
 Assign each post to exactly one of the following categories.
 
 analysis: A structured argument with specific evidence — named episodes, scenes, character arcs, animation techniques, or thematic patterns that another viewer could verify or dispute. The post argues toward a conclusion rather than just asserting one.
